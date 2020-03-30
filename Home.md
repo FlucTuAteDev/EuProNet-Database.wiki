@@ -15,7 +15,7 @@ The _colors_ table defines an id number for each color for use inside the databa
 ***
 We do not know what data your workstations can generate and we do not know what protocols your workstations use to connect to your computers. We also don't know exactly all the different steps of each country's operations. Therefore, we have intentionally designed our framework to be as flexible and expandable as possible.
 
-![Diagram](https://imgur.com/GgqyEE4.png)
+![Diagram]https://i.imgur.com/YIjOvQw.png
 
 Currently we have a NodeMCU board that simulates a workstation, an imagined 3D printer. When you press a colored button it starts to “print” a chip of that color. It also has a button to discard the chip (e.g. the print failed) and another button to indicate that the print has finished. 
 
