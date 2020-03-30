@@ -8,7 +8,8 @@ The _queries _table is where all the information about what's going on at each c
 In the _states _table each country will define the different states of their operation and assign code numbers to them. The codes don't have to be globally unique, they only have to be unique within the specific country's state codes. 
 
 The _countrycodes_ table keeps each country's name, two letter code and an id number we'll use inside the database. Here's how that looks: 
-![(Based on ISO 3166 and logo order)](https://i.imgur.com/IHHQ0Yl.png))
+
+![(Based on ISO 3166 and logo order)](https://i.imgur.com/IHHQ0Yl.png)
 
 The _colors_ table defines an id number for each color for use inside the database.
 ***
