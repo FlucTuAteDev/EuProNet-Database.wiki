@@ -19,7 +19,7 @@ We do not know what data your workstations can generate and we do not know what 
 
 Currently we have a NodeMCU board that simulates a workstation, an imagined 3D printer. When you press a colored button it starts to “print” a chip of that color. It also has a button to discard the chip (e.g. the print failed) and another button to indicate that the print has finished. 
 
-_collector.py_ communicates with the workstation through WiFi/Serial and writes the incoming data into a buffer file in the correct format. You do not necessarily have to use _collecor.py_, you can expand it or you can use your own tool. That's why we seperated the data collection and upload process into two seperate scripts. 
+_collector.py_ communicates with the workstation through WiFi/Serial and writes the incoming data into a buffer file in the correct format. You do not necessarily have to use _collecor.py_, you can expand it or you can use your own tool. That's why we seperated the data collection and upload process into two seperate scripts. <br>
 _filetosql.py_ monitors the buffer file and uploads its contents to the database. It attaches your country code automatically based on your login information. The date will also be added if it's not specified already.
 
 ***
